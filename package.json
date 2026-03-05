@@ -1,0 +1,1 @@
+{\n  "name": "react-vite-tailwind-project",\n  "version": "1.0.0",\n  "scripts": {\n    "dev": "vite",\n    "build": "vite build",\n    "serve": "vite preview"\n  },\n  "dependencies": {\n    "react": "^17.0.2",\n    "react-dom": "^17.0.2",\n    "tailwindcss": "^2.2.19",\n    "postcss": "^8.2.15",\n    "vite": "^2.5.8"\n  }\n}
